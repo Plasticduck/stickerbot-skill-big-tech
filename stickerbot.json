@@ -1,0 +1,9 @@
+{
+  "name": "big-tech",
+  "version": "1.0.0",
+  "description": "Request stickers and swag from major technology companies and their developer programs.",
+  "agenda_template": "We are reaching out to request stickers or promotional materials that your organization may have available for distribution.",
+  "default_item": "stickers",
+  "compose_extra": "Adopt a professional and respectful tone that acknowledges the organization's prominence in the technology sector. Frame the request as an opportunity for mutual benefit through brand visibility and community engagement. Emphasize how the materials will be used to promote awareness and enthusiasm within developer or tech-focused communities.",
+  "discovery_extra": "Target organizations known for significant technology innovation, software development, cloud services, hardware manufacturing, or developer advocacy. Look for companies with established marketing or developer relations departments that typically maintain swag inventories. Prioritize organizations with public community programs or developer outreach initiatives."
+}
